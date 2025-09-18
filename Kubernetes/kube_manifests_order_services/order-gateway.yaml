@@ -1,0 +1,34 @@
+apiVersion: networking.istio.io/v1alpha3  # Versi API yang digunakan
+kind: Gateway                            # Jenis sumber daya yang ingin dibuat
+metadata:
+  name: order-service-gateway            # Nama dari gateway
+spec:
+  selector:
+    istio: ingressgateway                # Memilih ingress gateway dari Istio
+  servers:
+    - port:
+        number: 80                        # Nomor port yang akan digunakan oleh gateway
+        name: http
+        protocol: HTTP                     # Protokol yang digunakan oleh port ini
+      hosts:
+        - "*"                               # Gateway ini akan menerima lalu lintas dari semua host
+
+---
+apiVersion: networking.istio.io/v1alpha3  # Versi API yang digunakan
+kind: VirtualService                       # Jenis sumber daya yang ingin dibuat
+metadata:
+  name: order-service                     # Nama dari virtual service
+spec:
+  hosts:
+    - "*"                                  # Virtual service ini akan menerima lalu lintas dari semua host
+  gateways:
+    - order-service-gateway                # Gateway yang digunakan oleh virtual service ini
+  http:
+    - match:
+        - uri:
+            prefix: /order                   # Jika URI dimulai dengan /order, maka lalu lintas akan diarahkan ke layanan ini
+      route:
+        - destination:
+            host: order-service.default.svc.cluster.local  # Host tujuan dari lalu lintas ini
+            port:
+              number: 3000                  # Port tujuan dari lalu lintas ini

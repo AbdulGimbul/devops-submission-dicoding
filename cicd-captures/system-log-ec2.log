@@ -1,0 +1,109 @@
+[    4.554909] systemd-journald[1043]: Received client request to flush runtime journal.
+[    5.031824] vif vif-0 enX0: renamed from eth0
+[    5.426785] SCSI subsystem initialized
+[    5.606968] input: Power Button as /devices/LNXSYSTM:00/LNXPWRBN:00/input/input0
+[    5.722497] RPC: Registered named UNIX socket transport module.
+[    5.728974] RPC: Registered udp transport module.
+[    5.732912] RPC: Registered tcp transport module.
+[    5.736466] RPC: Registered tcp NFSv4.1 backchannel transport module.
+[    5.842295] ACPI: button: Power Button [PWRF]
+[    5.845036] input: Sleep Button as /devices/LNXSYSTM:00/LNXSLPBN:00/input/input1
+[    5.956768] systemd-sysv-generator[1784]: SysV service '/etc/rc.d/init.d/cfn-hup' lacks a native systemd unit file. Automatically generating a unit file for compatibility. Please update package to include a native systemd unit file, in order to make it more safe and robust.
+[    6.003456] cryptd: max_cpu_qlen set to 1000
+[    6.018878] libata version 3.00 loaded.
+[    6.032088] ACPI: button: Sleep Button [SLPF]
+[    6.074561] ata_piix 0000:00:01.1: version 2.13
+[    6.121074] scsi host0: ata_piix
+[    6.129377] AVX2 version of gcm_enc/dec engaged.
+[    6.132867] AES CTR mode by8 optimization enabled
+[    6.251985] scsi host1: ata_piix
+[    6.252559] ata1: PATA max MWDMA2 cmd 0x1f0 ctl 0x3f6 bmdma 0xc100 irq 14
+[    6.252562] ata2: PATA max MWDMA2 cmd 0x170 ctl 0x376 bmdma 0xc108 irq 15
+[    8.264999] cloud-init[1995]: Cloud-init v. 22.2.2 running 'init' at Tue, 01 Aug 2023 03:35:19 +0000. Up 8.18 seconds.
+[    8.443180] cloud-init[1995]: ci-info: ++++++++++++++++++++++++++++++++++++++Net device info++++++++++++++++++++++++++++++++++++++
+[    8.460676] cloud-init[1995]: ci-info: +--------+------+----------------------------+---------------+--------+-------------------+
+[    8.492519] cloud-init[1995]: ci-info: | Device |  Up  |          Address           |      Mask     | Scope  |     Hw-Address    |
+[    8.510338] cloud-init[1995]: ci-info: +--------+------+----------------------------+---------------+--------+-------------------+
+[    8.530361] cloud-init[1995]: ci-info: |  enX0  | True |        172.31.30.56        | 255.255.240.0 | global | 02:bb:d8:7f:d6:14 |
+[    8.550365] cloud-init[1995]: ci-info: |  enX0  | True | fe80::bb:d8ff:fe7f:d614/64 |       .       |  link  | 02:bb:d8:7f:d6:14 |
+[    8.570345] cloud-init[1995]: ci-info: |   lo   | True |         127.0.0.1          |   255.0.0.0   |  host  |         .         |
+[    8.590352] cloud-init[1995]: ci-info: |   lo   | True |          ::1/128           |       .       |  host  |         .         |
+[    8.600221] cloud-init[1995]: ci-info: +--------+------+----------------------------+---------------+--------+-------------------+
+[    8.620287] cloud-init[1995]: ci-info: ++++++++++++++++++++++++++++++Route IPv4 info++++++++++++++++++++++++++++++
+[    8.640388] cloud-init[1995]: ci-info: +-------+-------------+-------------+-----------------+-----------+-------+
+[    8.670236] cloud-init[1995]: ci-info: | Route | Destination |   Gateway   |     Genmask     | Interface | Flags |
+[    8.677252] cloud-init[1995]: ci-info: +-------+-------------+-------------+-----------------+-----------+-------+
+[    8.700388] cloud-init[1995]: ci-info: |   0   |   0.0.0.0   | 172.31.16.1 |     0.0.0.0     |    enX0   |   UG  |
+[    8.720322] cloud-init[1995]: ci-info: |   1   |  172.31.0.2 | 172.31.16.1 | 255.255.255.255 |    enX0   |  UGH  |
+[    8.740451] cloud-init[1995]: ci-info: |   2   | 172.31.16.0 |   0.0.0.0   |  255.255.240.0  |    enX0   |   U   |
+[    8.760415] cloud-init[1995]: ci-info: |   3   | 172.31.16.1 |   0.0.0.0   | 255.255.255.255 |    enX0   |   UH  |
+[    8.780455] cloud-init[1995]: ci-info: +-------+-------------+-------------+-----------------+-----------+-------+
+[    8.800426] cloud-init[1995]: ci-info: +++++++++++++++++++Route IPv6 info+++++++++++++++++++
+[    8.820428] cloud-init[1995]: ci-info: +-------+-------------+---------+-----------+-------+
+[    8.828690] cloud-init[1995]: ci-info: | Route | Destination | Gateway | Interface | Flags |
+[    8.850387] cloud-init[1995]: ci-info: +-------+-------------+---------+-----------+-------+
+[    8.860475] cloud-init[1995]: ci-info: |   1   |  fe80::/64  |    ::   |    enX0   |   U   |
+[    8.880418] cloud-init[1995]: ci-info: |   3   |    local    |    ::   |    enX0   |   U   |
+[    8.903547] cloud-init[1995]: ci-info: |   4   |  multicast  |    ::   |    enX0   |   U   |
+[    8.920306] cloud-init[1995]: ci-info: +-------+-------------+---------+-----------+-------+
+[   10.831571] cloud-init[1995]: Generating public/private ed25519 key pair.
+[   10.840192] cloud-init[1995]: Your identification has been saved in /etc/ssh/ssh_host_ed25519_key
+[   10.870127] cloud-init[1995]: Your public key has been saved in /etc/ssh/ssh_host_ed25519_key.pub
+[   10.900143] cloud-init[1995]: The key fingerprint is:
+[   10.905775] cloud-init[1995]: SHA256:HnhUIWu21V+0PtmiWDnjIWvDxpuAwcpGAsSvNnC5lv8 root@ip-172-31-30-56.ap-southeast-1.compute.internal
+[   10.934980] cloud-init[1995]: The key's randomart image is:
+[   10.950141] cloud-init[1995]: +--[ED25519 256]--+
+[   10.967342] cloud-init[1995]: |..      . o.    .|
+[   10.986936] cloud-init[1995]: |..       + .   ..|
+[   11.028335] cloud-init[1995]: |. ..    = . .  ..|
+[   11.057760] cloud-init[1995]: |..o. . = o   o..o|
+[   11.100913] cloud-init[1995]: |..oo. + S . * o+.|
+[   11.121963] cloud-init[1995]: | +++ . = + * = ..|
+[   11.141236] cloud-init[1995]: |....+ . o O o    |
+[   11.170249] cloud-init[1995]: |   ..    + +     |
+[   11.180169] cloud-init[1995]: |     .E   o      |
+[   11.200174] cloud-init[1995]: +----[SHA256]-----+
+[   11.210157] cloud-init[1995]: Generating public/private ecdsa key pair.
+[   11.220139] cloud-init[1995]: Your identification has been saved in /etc/ssh/ssh_host_ecdsa_key
+[   11.260249] cloud-init[1995]: Your public key has been saved in /etc/ssh/ssh_host_ecdsa_key.pub
+[   11.290162] cloud-init[1995]: The key fingerprint is:
+[   11.300106] cloud-init[1995]: SHA256:VRMMFkHGPmCuxQhXW8O5tm2R2F9DdbIE8StoP5SXICk root@ip-172-31-30-56.ap-southeast-1.compute.internal
+[   11.348162] cloud-init[1995]: The key's randomart image is:
+[   11.380259] cloud-init[1995]: +---[ECDSA 256]---+
+[   11.385768] cloud-init[1995]: |       ..+X**+o +|
+[   11.394137] cloud-init[1995]: |    . . o=++.+ +.|
+[   11.420806] cloud-init[1995]: |     o =Eo++..+  |
+[   11.431423] cloud-init[1995]: |      . +o*o+o +.|
+[   11.460618] cloud-init[1995]: |       oS.o++o+..|
+[   11.480244] cloud-init[1995]: |      .  ..ooo.  |
+[   11.500219] cloud-init[1995]: |           .o    |
+[   11.514631] cloud-init[1995]: |             .   |
+[   11.527125] cloud-init[1995]: |                 |
+[   11.556627] cloud-init[1995]: +----[SHA256]-----+
+[   12.060323] cloud-init[2081]: Cloud-init v. 22.2.2 running 'modules:config' at Tue, 01 Aug 2023 03:35:22 +0000. Up 11.91 seconds.
+2023/08/01 03:35:23Z: Amazon SSM Agent v3.1.1927.0 is running
+2023/08/01 03:35:23Z: OsProductName: Amazon Linux
+2023/08/01 03:35:23Z: OsVersion: 2023
+[   13.203864] cloud-init[2099]: Cloud-init v. 22.2.2 running 'modules:final' at Tue, 01 Aug 2023 03:35:24 +0000. Up 13.06 seconds.
+ci-info: ++++++++++++++++++++++++++++++Authorized keys from /home/ec2-user/.ssh/authorized_keys for user ec2-user++++++++++++++++++++++++++++++
+ci-info: +---------+-------------------------------------------------------------------------------------------------+---------+--------------+
+ci-info: | Keytype |                                       Fingerprint (sha256)                                      | Options |   Comment    |
+ci-info: +---------+-------------------------------------------------------------------------------------------------+---------+--------------+
+ci-info: | ssh-rsa | c6:9a:4d:23:6d:8d:bc:61:e7:b7:7f:43:cd:91:ba:b8:e6:1b:31:5a:97:e3:58:b2:f8:85:25:73:d1:02:d6:e3 |    -    | abdl_aws_key |
+ci-info: +---------+-------------------------------------------------------------------------------------------------+---------+--------------+
+<14>Aug  1 03:35:24 cloud-init: #############################################################
+<14>Aug  1 03:35:24 cloud-init: -----BEGIN SSH HOST KEY FINGERPRINTS-----
+<14>Aug  1 03:35:24 cloud-init: 256 SHA256:VRMMFkHGPmCuxQhXW8O5tm2R2F9DdbIE8StoP5SXICk root@ip-172-31-30-56.ap-southeast-1.compute.internal (ECDSA)
+<14>Aug  1 03:35:24 cloud-init: 256 SHA256:HnhUIWu21V+0PtmiWDnjIWvDxpuAwcpGAsSvNnC5lv8 root@ip-172-31-30-56.ap-southeast-1.compute.internal (ED25519)
+<14>Aug  1 03:35:24 cloud-init: -----END SSH HOST KEY FINGERPRINTS-----
+<14>Aug  1 03:35:24 cloud-init: #############################################################
+-----BEGIN SSH HOST KEY KEYS-----
+ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBHYInqFLhbtwkIeY8BadvkvExLcZv/MKpW8Kv45aO0a+CbOjkubTScQpuyQlwVxu75qvgj7Dl13FIfYQNJ6tk70= root@ip-172-31-30-56.ap-southeast-1.compute.internal
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIA/R5T/NixzzQFqiF28eeSKhp8vOm7Uh9b+S8L9XEn4B root@ip-172-31-30-56.ap-southeast-1.compute.internal
+-----END SSH HOST KEY KEYS-----
+[   13.754594] cloud-init[2099]: Cloud-init v. 22.2.2 finished at Tue, 01 Aug 2023 03:35:24 +0000. Datasource DataSourceEc2.  Up 13.73 seconds
+
+Amazon Linux 2023
+Kernel 6.1.38-59.109.amzn2023.x86_64 on an x86_64 (-)
+
+ip-172-31-30-56 login: 

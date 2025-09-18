@@ -1,0 +1,46 @@
+apiVersion: v1  # Versi API yang digunakan
+kind: ConfigMap  # Jenis sumber daya yang ingin dibuat
+metadata:
+  name: order-service-config  # Nama dari ConfigMap
+data:
+  AMQP_URL: "amqp://my-rabbitmq:5672"  # URL koneksi ke RabbitMQ
+  PORT: "3000"  # Port yang digunakan oleh aplikasi
+
+---
+apiVersion: apps/v1  # Versi API yang digunakan
+kind: Deployment     # Jenis sumber daya yang ingin dibuat
+metadata:
+  name: order-service  # Nama dari deployment
+spec:
+  replicas: 1         # Jumlah replika yang akan dibuat
+  selector:
+    matchLabels:
+      app: order-service  # Label yang digunakan untuk mencocokkan pod
+  template:
+    metadata:
+      labels:
+        app: order-service  # Label yang akan diberikan ke pod
+    spec:
+      containers:
+        - name: order-service  # Nama dari kontainer
+          image: ghcr.io/abdulgimbul/order-service  # Image yang digunakan oleh kontainer
+          ports:
+            - containerPort: 3000  # Port yang akan dibuka oleh kontainer
+          envFrom:
+            - configMapRef:
+                name: order-service-config  # Menggunakan ConfigMap untuk environment variables
+
+---
+apiVersion: v1   # Versi API yang digunakan
+kind: Service    # Jenis sumber daya yang ingin dibuat
+metadata:
+  name: order-service  # Nama dari service
+spec:
+  selector:
+    app: order-service  # Label yang digunakan untuk mencocokkan pod
+  ports:
+    - protocol: TCP     # Protokol yang digunakan oleh service ini
+      port: 80          # Port yang akan dibuka oleh service ini
+      targetPort: 3000  # Port target dari pod yang akan diarahkan oleh service ini
+      nodePort: 30081   # Port node di mana service ini dapat diakses
+  type: NodePort       # Tipe dari service ini

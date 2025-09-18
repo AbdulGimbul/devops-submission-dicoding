@@ -1,0 +1,2 @@
+- order-service: https://github.com/AbdulGimbul/a433-microservices/pkgs/container/order-service
+- shipping-service: https://github.com/AbdulGimbul/a433-microservices/pkgs/container/shipping-service
